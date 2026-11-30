@@ -1,6 +1,6 @@
-I build evidence that an AI agent's work actually happened, in a form someone who wasn't there can check.
+Python engineer working on agent infrastructure. Fixes merged in Google ADK, the A2A Python SDK and agentrust's cMCP.
 
-That means two things in practice. A record of what the agent's tool calls did, signed and chained so an edit shows. And a rerun of someone else's work from a clean checkout, with every command, deviation and failed run written down. Every result below has a cheap baseline next to it, and the ones where the baseline won are kept.
+Alongside that I build two things. A record of what the agent's tool calls did, signed and chained so an edit shows. And a rerun of someone else's work from a clean checkout, with every command, deviation and failed run written down. Every result below has a cheap baseline next to it, and the ones where the baseline won are kept.
 
 **Available for fixed-price agent reliability audits.** Email [battyrises@gmail.com](mailto:battyrises@gmail.com). Written scope and written report. Bengaluru, working async.
 
